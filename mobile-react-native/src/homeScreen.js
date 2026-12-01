@@ -142,7 +142,7 @@ const HomeScreen = () => {
         title={stateLED.value ? "Desligar LED" : "Ligar LED"}
         onPress={ledToggle}
         disabled={enviando || stateLED.value === null || modoAutomatico === true}
-        color="#164E82"
+        color="#256D5C"
       />
       {modoAutomatico === true && (
         <Text style={styles.texto}>
@@ -161,7 +161,7 @@ const HomeScreen = () => {
         title={modoAutomatico === true ? "Voltar ao modo manual" : "Ativar modo automático"}
         onPress={alternarModoAutomatico}
         disabled={enviando}
-        color="#164E82"
+        color="#256D5C"
       />
 
       <Text style={styles.texto}>Novo limite de luz (%)</Text>
@@ -173,13 +173,13 @@ const HomeScreen = () => {
         maxLength={3}
         accessibilityLabel="Novo limite de luz em porcentagem"
         placeholder="0 a 100"
-        placeholderTextColor="#64748B"
+        placeholderTextColor="#777777"
       />
       <Button
         title="Aplicar limite"
         onPress={aplicarLimite}
         disabled={enviando}
-        color="#164E82"
+        color="#256D5C"
       />
 
       <Text style={styles.mensagem}>{mensagem}</Text>
